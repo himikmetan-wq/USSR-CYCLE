@@ -1,0 +1,8 @@
+{
+	"appId": "ru.benchcycle.app",
+	"appName": "Бенч-Цикл",
+	"webDir": "www",
+	"android": {
+		"allowMixedContent": false
+	}
+}
